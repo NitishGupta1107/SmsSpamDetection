@@ -18,3 +18,8 @@ __pycache__/
 
 backup_models/
 
+
+backup_models/
+env/
+.venv/
+venv/
